@@ -1,0 +1,13 @@
+a) Which statical measure would you choose? Why?
+
+Answer:  Median
+
+Explanation: Since there are extreme values like 300000, which can be affect the mean value and
+also there are blank values which also complicate mean value. Therefore, median gives the middle value 
+which  not affect the extreme highs or lows and gives the typical sales more accurately.
+
+b)Excel Formula :
+=MEDIAN(SUMIF(D2:D11,"South",C2:C11))
+
+c)Modified formula :
+=AVERAGEIFS(C2:C11,D2:D11,"South",C2:C11,"<300000")
